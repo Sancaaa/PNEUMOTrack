@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">PNEUMOTrack</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_results">Analysis Results</string>
+    <string name="notif_channel_results_desc">Notifies when a cough analysis is ready</string>
+    <string name="notif_uploading_title">Analyzing cough audio…</string>
+    <string name="notif_result_ready_title">Analysis ready</string>
+    <string name="notif_result_pneumonia">A sign of pneumonia was detected. Tap to view.</string>
+    <string name="notif_result_clear">No pneumonia signs detected. Tap to view.</string>
+    <string name="notif_result_failed_title">Analysis failed</string>
+    <string name="notif_result_failed_text">Upload failed. Tap to retry.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hi, %1$s!</string>
+    <string name="home_status_line">Here\'s your child\'s status.</string>
+    <string name="home_last_analysis">Last Cough Analysis</string>
+    <string name="home_recommendation">Recommendation</string>
+    <string name="home_recommendation_body">Contact the nearest doctor\nVisit the clinic if it worsens</string>
+    <string name="home_new_recording">New Recording</string>
+    <string name="home_recordings">Recordings</string>
+    <string name="home_see_all">See all</string>
+    <string name="status_pneumonia">A Sign of Pneumonia detected</string>
+    <string name="status_clear">No pneumonia signs detected</string>
+    <string name="status_processing">Analyzing…</string>
+    <string name="status_failed">Analysis failed — tap to retry</string>
+    <string name="status_empty">No recordings yet</string>
+
+    <!-- Guidance -->
+    <string name="guidance_title">Recording Audio</string>
+    <string name="guidance_hold">Hold the phone as shown.</string>
+    <string name="guidance_noise">Checking ambient noise level</string>
+    <string name="guidance_okay">Okay</string>
+    <string name="guidance_too_noisy">Too Noisy</string>
+    <string name="guidance_start">Start</string>
+
+    <!-- Recording -->
+    <string name="recording_title">Recording Audio</string>
+    <string name="recording_hint">Have the kid cough for 5 times.</string>
+    <string name="recording_too_short">Recording too short. Please cough a few times.</string>
+
+    <!-- Loading -->
+    <string name="loading_analyzing">Analyzing cough audio…</string>
+    <string name="loading_subtitle">This may take a few moments.\nHang tight!</string>
+
+    <!-- Result -->
+    <string name="result_title">Cough Analysis</string>
+    <string name="result_pneumonia_headline">Pneumonia risk detected\nneeds attention</string>
+    <string name="result_clear_headline">No pneumonia signs\nlooks clear</string>
+    <string name="result_pneumonia_pattern">Pneumonia Coughing Pattern</string>
+    <string name="result_clear_pattern">Normal Coughing Pattern</string>
+    <string name="result_record_new">Record New Audio</string>
+    <string name="result_failed_retry">Retry analysis</string>
+
+    <!-- Recording list -->
+    <string name="list_title">All Recordings</string>
+    <string name="list_count">%1$d Recordings</string>
+
+    <!-- Permissions -->
+    <string name="perm_mic_rationale">PNEUMOTrack needs microphone access to record your child\'s cough for analysis.</string>
+    <string name="perm_mic_denied">Microphone permission is required. Enable it in Settings to record.</string>
+</resources>
